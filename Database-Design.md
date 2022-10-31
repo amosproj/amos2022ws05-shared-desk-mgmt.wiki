@@ -1,0 +1,1 @@
+![Database Model](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Database%20Model.png)
