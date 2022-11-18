@@ -1,4 +1,4 @@
 This page lists all the claims in the JWT:
 
-- JwtRegisteredClaimNames.Email
+- JwtRegisteredClaimNames.NameId (represents our UserID)
 - IsCompanyAdmin
