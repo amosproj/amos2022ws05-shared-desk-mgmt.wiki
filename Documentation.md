@@ -11,20 +11,23 @@ Make sure that software is running. To start the software, follow the instructio
 5. If you don't want to register a new user, log in with the following credentials:  
 **E-Mail:** bob.employee@acme.com  
 **Password:** test123
-6. Once you're logged in, you see the homepage with your most recent bookings.
+6. Once you're logged in, you see the homepage with your upcomming bookings.
 ![Home Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/index_page.png)
-7. Log out by hitting the "Logout"-Button in the top right corner when you're finished.
+7. When you've got an booking for today, you can perform a Check-In.
+![Home Page_checkedin](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/index_page2.png)
+8. Feel free to look around and use the other functions as shown below.   
+9. Log out by hitting the "Logout"-Button in the left bar when you're finished.
 #### Book a new desk
-1. Click on "Add new booking" in the navigation bar.
-2. Now, you can select your preferred time, location, building, room and type of desk. Then hit the "Search for Desk"-Button.
-![Add new booking page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/addBooking_page.png)
-3. Afterwards you can see all desks that meet your selected criteria grouped by location.
-![Search Results Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/searchresult_page.png)
-To book a timeslot at a desk, hit the "Book"-Button by the desk and check the input once more.
-![Search Results Pop Up](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/searchresult_popup_page.png)
+1. Click on "Book a desk" in the sidebar.
+![Book a desk](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/addBooking_page.png)
+2. Now, you can select your preferred start and end time, location, building, room and type of desk. If there are available desks eet your selected criteria, they will be shown.
+![Book a desk - Available Desks](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/addBooking_page1.png)
+3. To book a timeslot at a desk, hit the "Book"-Button by the desk. If the desk is available you will be informed.
+![Book a desk - Booking](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/addBooking_page2.png)
 4. Congratulations! You've now booked a desk!
+![Book a desk - Booking Successful](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/addBooking_page3.png)
 #### Manage your bookings
-1. Click on "Bookings" in the navigation bar.
+1. Click on "Bookings" in the sidebar.
 2. Now you can edit or delete your future bookings by using the buttons to the right of each booking.
 ![Booking Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/booking_page.png)
 
@@ -33,13 +36,21 @@ To book a timeslot at a desk, hit the "Book"-Button by the desk and check the in
 2. Log in with your credentials with admin rights or use the following credentials:  
 **E-Mail:** alice.admin@acme.com  
 **Password:** test123
-3. Click on "User Management" in the navigation bar.
-4. On the overview-tab you see all registered and approved users. Here, you can edit the user rights and their names.
+4. Feel free to look around and use the user functions and the admin functions as shown below.   
+5. Log out by hitting the "Logout"-Button in the left bar when you're finished.
+#### User Managment
+1. Click on "User Management" in the sidebar.
+2. On the overview-tab you see all registered and approved users. Here, you can edit the user rights and their names.
 ![Overview Tab](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_manage_only_admin.png)
-5. On the requests-tab you see all users who registered already, but are not yet approved. Here, you can approve or decline the approval requests.
+3. On the requests-tab you see all users who registered already, but are not yet approved. Here, you can approve or decline the approval requests.
 ![Requests Tab](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_request_only_admin.png)
-6. Otherwise you can act like a normal user.
-
+4. Otherwise you can act like a normal user.
+#### Resource Management
+1. Click on "Resource Management" in the sidebar.
+2. On the ride side you find a button to add new resources
+![Ressource Management Overview](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/resourceManagement_only_admin.png)
+3. You can use the filters to list desk you want to manage with the buttons on the right.
+![Ressource Management Deskslist](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/resourceManagement_desks_only_admin.png)
 # Build Documentation
 ### Requirements
 * Running Docker environment
