@@ -6,12 +6,12 @@ Make sure that software is running. To start the software, follow the instructio
 ![Login Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/login_page.png)
 2. Create an account via the Register-Dialogue which is opened by clicking the "Register"-Button on the Login-Dialogue.
 ![Register Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/register_page.png)
-3. Get in touch with a developer who can approve your registration request.
+3. Get in touch with a developer or your company admin who can approve your registration request.
 4. Log in with your credentials.
 5. If you don't want to register a new user, log in with the following credentials:  
 **E-Mail:** bob.employee@acme.com  
 **Password:** test123
-6. Once you're logged in, you see the homepage with your upcomming bookings.
+6. Once you're logged in, you see the homepage with your upcoming bookings.
 ![Home Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/index_page.png)
 7. When you've got an booking for today, you can perform a Check-In.
 ![Home Page_checkedin](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/index_page2.png)
