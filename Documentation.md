@@ -38,9 +38,9 @@ Make sure that software is running. To start the software, follow the instructio
 **Password:** test123
 4. Feel free to look around and use the user functions and the admin functions as shown below.   
 5. Log out by hitting the "Logout"-Button in the left bar when you're finished.
-#### User Managment
+#### User Management
 1. Click on "User Management" in the sidebar.
-2. On the overview-tab you see all registered and approved users. Here, you can edit the user rights and their names.
+2. On the overview-tab you see all registered and approved users. Here, you can edit the user rights and their names. You can also delete users by clicking on the trash can icon.
 ![Overview Tab](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_manage_only_admin.png)
 3. On the requests-tab you see all users who registered already, but are not yet approved. Here, you can approve or decline the approval requests.
 ![Requests Tab](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_request_only_admin.png)
