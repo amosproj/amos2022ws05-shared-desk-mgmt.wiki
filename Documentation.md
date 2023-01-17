@@ -13,7 +13,7 @@ Make sure that software is running. To start the software, follow the instructio
 **Password:** test123
 6. Once you're logged in, you see the homepage with your upcoming bookings.
 ![Home Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/index_page.png)
-7. When you've got an booking for today, you can perform a Check-In.
+7. When you've got a booking for today, you can perform a Check-In.
 ![Home Page_checkedin](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/index_page2.png)
 8. Feel free to look around and use the other functions as shown below.   
 9. Log out by hitting the "Logout"-Button in the left bar when you're finished.
@@ -44,12 +44,12 @@ Make sure that software is running. To start the software, follow the instructio
 ![Overview Tab](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_manage_only_admin.png)
 3. On the requests-tab you see all users who registered already, but are not yet approved. Here, you can approve or decline the approval requests.
 ![Requests Tab](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_request_only_admin.png)
-4. Otherwise you can act like a normal user.
 #### Resource Management
 1. Click on "Resource Management" in the sidebar.
-2. On the ride side you find a button to add new resources
+2. You find a button to add new resources in the top right corner.
+3. Select the resource type with the button next to it.
 ![Ressource Management Overview](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/resourceManagement_only_admin.png)
-3. You can use the filters to list desk you want to manage with the buttons on the right.
+4. You can use the filters to list the resources you want to manage.
 ![Ressource Management Deskslist](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/resourceManagement_desks_only_admin.png)
 # Build Documentation
 ### Requirements
