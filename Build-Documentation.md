@@ -1,7 +1,8 @@
-# Preparations
+# Production Build 
+## Preparations
 * Docker Installation
 * Environment for .sh scripts
-# Production Build Process
+## Build Process
 1. Clone git repository
 2. navigate in the src-folder
 3. Copy the `.env.template` file to `.env.local`
