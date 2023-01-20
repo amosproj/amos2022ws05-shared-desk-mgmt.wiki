@@ -15,4 +15,4 @@ The frontend should now be reachable on `http://localhost:3000`. After that you 
 docker exec -i deskstar_postgres psql -U postgres deskstar < ./deskstar-db/dummy-data.sql
 ```
 
-The dummy data already contain some companies you can use and also some test users. You can find further information in the user documentation.
+The dummy data already contain some companies you can use and also some test users. You can find further information in the [user documentation](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/wiki/User-Documentation).
