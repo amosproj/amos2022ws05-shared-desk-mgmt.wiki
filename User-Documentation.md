@@ -1,7 +1,6 @@
-# User Documentation
-### Preparations
+# Preparations
 Make sure that software is running. To start the software, follow the instructions in the [Build Documentation](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/wiki/Documentation#build-documentation).
-### Workflow
+# User Workflow
 1. Open a browser and navigate to [http://localhost:3000](http://localhost:3000).
 ![Login Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/login_page.png)
 2. Create an account via the Register-Dialogue which is opened by clicking the "Register"-Button on the Login-Dialogue.
@@ -17,7 +16,7 @@ Make sure that software is running. To start the software, follow the instructio
 ![Home Page_checkedin](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/index_page2.png)
 8. Feel free to look around and use the other functions as shown below.   
 9. Log out by hitting the "Logout"-Button in the left bar when you're finished.
-#### Book a new desk
+## Book a new desk
 1. Click on "Book a desk" in the sidebar.
 ![Book a desk](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/addBooking_page.png)
 2. Now, you can select your preferred start and end time, location, building, room and type of desk. If there are available desks eet your selected criteria, they will be shown.
@@ -26,19 +25,19 @@ Make sure that software is running. To start the software, follow the instructio
 ![Book a desk - Booking](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/addBooking_page2.png)
 4. Congratulations! You've now booked a desk!
 ![Book a desk - Booking Successful](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/addBooking_page3.png)
-#### Manage your bookings
+## Manage your bookings
 1. Click on "Bookings" in the sidebar.
 2. Now you can edit or delete your future bookings by using the buttons to the right of each booking.
 ![Booking Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/booking_page.png)
 
-### Admin Workflow
+# Admin Workflow
 1. Open a browser and navigate to [http://localhost:3000](http://localhost:3000).
 2. Log in with your credentials with admin rights or use the following credentials:  
 **E-Mail:** alice.admin@acme.com  
 **Password:** test123
 4. Feel free to look around and use the user functions and the admin functions as shown below.   
 5. Log out by hitting the "Logout"-Button in the left bar when you're finished.
-#### User Management
+## User Management
 1. Click on "User Management" in the sidebar.
 ![Overview Tab](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_manage_only_admin.png)
 2. On the overview-tab you see all registered and approved users. Here, you can edit the user rights and their names. You can also delete users by clicking on the trash can icon.
@@ -46,30 +45,10 @@ Make sure that software is running. To start the software, follow the instructio
 ![Delete User Modal](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_manage_delete_only_admin.png)
 3. On the requests-tab you see all users who registered already, but are not yet approved. Here, you can approve or decline the approval requests.
 ![Requests Tab](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_request_only_admin.png)
-#### Resource Management
+## Resource Management
 1. Click on "Resource Management" in the sidebar.
 2. You find a button to add new resources in the top right corner.
 3. Select the resource type with the button next to it.
 ![Ressource Management Overview](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/resourceManagement_only_admin.png)
 4. You can use the filters to list the resources you want to manage.
 ![Ressource Management Deskslist](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/resourceManagement_desks_only_admin.png)
-# Build Documentation
-### Requirements
-* Running Docker environment
-### Preparations
-Check out the GitHub-Repository.
-### Build and run
-1. Navigate to the src-folder.
-2. Run the start.sh script.
-3. If you need further guidance, follow the steps in the [build process video](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Deliverables/sprint-05/build-process-video-rebuild.mp4).
-
-# Design Documentation
-### Software architecture
-![Software Architecture](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/architecture.png)
-### Database model
-![Database Model](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Database%20Model.png)
-### Core technologies
-* Docker
-* .NET
-* Next.js
-* For more details see [bill of materials](https://docs.google.com/spreadsheets/d/1LUbmaLufCeIq6UPbuvRlQrnZx9TGKXqAJfG-utjM0dc/edit#gid=927854276).
