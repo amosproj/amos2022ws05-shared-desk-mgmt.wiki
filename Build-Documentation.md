@@ -8,7 +8,7 @@
 4. Add the necessary settings to the `.env.local` or change it.
 
 The frontend should now be reachable on `http://localhost:3000`. After that you should be able to register, login and use the software.
-If you need further informations, please look at the build process video or conact the developers.
+If you need further informations, please look at the [build procedd video](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Deliverables/sprint-05/build-process-video-rebuild.mp4) or conact the developers.
 
 5. OPTIONAL: If you want to fill the database with our dummy-data you can use the following command:
 
