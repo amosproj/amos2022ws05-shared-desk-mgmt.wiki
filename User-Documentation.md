@@ -1,5 +1,5 @@
 # Preparations
-Make sure that software is running. To start the software, follow the instructions in the [Build Documentation](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/wiki/Documentation#build-documentation).
+Make sure that software is running. To start the software, follow the instructions in the [Build Documentation](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/wiki/Build-Documentation).
 # User Workflow
 1. Open a browser and navigate to [http://localhost:3000](http://localhost:3000).
 ![Login Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/login_page.png)
