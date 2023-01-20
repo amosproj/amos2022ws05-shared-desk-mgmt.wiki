@@ -15,4 +15,4 @@ The frontend should now be reachable on `http://localhost:3000`. After that you 
 docker exec -i deskstar_postgres psql -U postgres deskstar < ./deskstar-db/dummy-data.sql
 ```
 
-The dummy data already contain some companies you can use and also some test users. You can find the login data at the bottom of this README.
+The dummy data already contain some companies you can use and also some test users. You can find further information in the user documentation.
