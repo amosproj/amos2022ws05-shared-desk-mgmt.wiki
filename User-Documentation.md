@@ -3,7 +3,7 @@ There are two options:
 1. Make sure that the software is running. To start the software, follow the instructions in the [Build Documentation](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/wiki/Build-Documentation).
 2. Use the [production server](http://deskstar.de).
 # User Workflow
-1. Open a browser and navigate to [http://localhost:3000](http://localhost:3000) or [http://deskstar.de](http://deskstar.de).
+1. Open a browser and navigate to [http://localhost:3000](http://localhost:3000) or [http://deskstar.de](about:http://deskstar.de).
 ![Login Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/login_page.png)
 2. Create an account via the Register-Dialogue which is opened by clicking the "Register"-Button on the Login-Dialogue.
 ![Register Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/register_page.png)
