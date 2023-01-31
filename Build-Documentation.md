@@ -4,12 +4,12 @@
 * Environment for .sh scripts
 ## How-To
 1. Clone git repository
-2. navigate in the src-folder
+2. Navigate to the src-folder
 3. Copy the `.env.template` file to `.env.local`
-4. Add the necessary settings to the `.env.local` or change it.
+4. Edit the settings in `.env.local` if necessary.
 
 The frontend should now be reachable on `http://localhost:3000`. After that you should be able to register, login and use the software.
-If you need further informations, please look at the [build process video](https://raw.githubusercontent.com/amosproj/amos2022ws05-shared-desk-mgmt/main/Deliverables/sprint-05/build-process-video-rebuild.mp4) or conact the developers.
+If you need further informations, please look at the [build process video](https://raw.githubusercontent.com/amosproj/amos2022ws05-shared-desk-mgmt/main/Deliverables/sprint-05/build-process-video-rebuild.mp4) or contact the developers.
 
 5. OPTIONAL: If you want to fill the database with our dummy-data you can use the following command:
 
