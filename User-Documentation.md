@@ -48,6 +48,8 @@ There are two options:
 ![Update Rights Modal](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_manage_makeAdmin_only_admin.png)
 3. On the requests-tab you see all users who registered already, but are not yet approved. Here, you can approve or decline the approval requests.
 ![Requests Tab](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/user_page_request_only_admin.png)
+4. On the restore-tab you can restore user, you have deleted. Therefor click on the green icon.
+![https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/user_page_restore_only_admin.png](Restore Tab)
 ## Resource Management
 1. Click on "Resource Management" in the sidebar.
 2. You find a button to add new resources in the top right corner.
