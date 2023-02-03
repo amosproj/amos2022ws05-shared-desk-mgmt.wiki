@@ -1,7 +1,7 @@
 [Swagger Dokumentation](https://amosproj.github.io/amos2022ws05-shared-desk-mgmt/)
 
 Init Version:
-[[# API Specification
+# API Specification
 
 Sinnvolle Error Messages sind gefordert.
 
