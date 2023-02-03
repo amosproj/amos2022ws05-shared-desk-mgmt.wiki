@@ -1,4 +1,7 @@
-# API Specification
+[Swagger Dokumentation](https://amosproj.github.io/amos2022ws05-shared-desk-mgmt/)
+
+Init Version:
+[[# API Specification
 
 Sinnvolle Error Messages sind gefordert.
 
@@ -303,4 +306,5 @@ Get a list of users
 
 ### /withToken
 
-### /admin
+### /admin](https://amosproj.github.io/amos2022ws05-shared-desk-mgmt/)https://amosproj.github.io/amos2022ws05-shared-desk-mgmt/
+](https://amosproj.github.io/amos2022ws05-shared-desk-mgmt/)
