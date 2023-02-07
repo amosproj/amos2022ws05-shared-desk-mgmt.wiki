@@ -1,3 +1,20 @@
+##### Table of Contents  
+
+[Technical Design Overview](#technical-design-overview)
+
+[Software Architecture](#software-architecture)
+
+[Frontend](##frontend)
+
+[Backend](##backend)
+
+[Database](##database)
+
+[API Specification](#api-specification)
+
+[Detailed List of Technology](#detailed-list-of-technology)
+
+
 # Technical Design Overview
 
 Our industry partner specified requirements for the rough technology stack. This included React for the frontend and .Net with C# in the backend. 
@@ -11,19 +28,6 @@ For designing our application, we used **DaisyUI** on top of **Tailwind CSS**. T
 **PostgresSQL** was chosen for the database, as it is a powerful and reliable relational database. 
 
 To ensure the application ran smoothly on different machines, we set up a **devcontainer**. Creating a devcontainer for a project allowed us to ensure consistent development across different machines. A devcontainer provides a development environment that is pre-configured and tailored to the specific needs of our project, and it also allows for easy setup and configuration of the development environment. Additionally, a devcontainer can be used to package the application and its dependencies into a single package, which can be easily deployed to our production server. This helps to ensure that the application will run consistently and reliably on different machines, regardless of their configuration.
-
-##### Table of Contents  
-[Software Architecture](#software-architecture)
-
-[Frontend](##frontend)
-
-[Backend](##backend)
-
-[Database](##database)
-
-[API Specification](#api-specification)
-
-[Detailed List of Technology](#detailed-list-of-technology)
 
 # Software architecture
 The following image provides an overview of our entire runtime and code components.
