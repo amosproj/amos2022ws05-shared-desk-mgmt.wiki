@@ -1,3 +1,9 @@
+##### Table of Contents  
+[Preparations](#preparations)
+
+[User Workflow](#user-workflow)
+
+[Admin Workflow](#admin-workflow)
 # Preparations
 There are two options:
 1. Make sure that the software is running. To start the software, follow the instructions in the [Build Documentation](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/wiki/Build-Documentation).
@@ -63,6 +69,6 @@ P.S.: If you log in during december, you can find a santa hat on our logo.
 ![Ressource Management Overview](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/resourceManagement_only_admin.png)
 4. You can use the filters to list the resources you want to manage.
 ![Ressource Management Deskslist](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/resourceManagement_desks_only_admin.png)
-5. On the overview-tab you see all active resources. Here, you can edit the resources. You can also delete resources by clicking on the trash can icon. ![](RessourceManagementEdit)![Ressource Management Delete Modal](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/resourceManagement_deleteDesk_only_admin.png)
+5. On the overview-tab you see all active resources. Here, you can edit the resources. You can also delete resources by clicking on the trash can icon. ![RessourceManagementEdit](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/resourceManagement_editDesk_only_admin.png)![Ressource Management Delete Modal](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/resourceManagement_deleteDesk_only_admin.png)
 6. Click on "Archived Resources" in the side bar to restore deleted resources.
 ![Restore Resources Page](RessourceManagementEdit)![Ressource Management Delete Modal](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/resourceManagement_restoreDesks_only_admin.png)
