@@ -31,10 +31,10 @@ The following image provides an overview of our entire runtime and code componen
 ![Software Architecture](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/architecture.png)
 
 ## Frontend
-The UI of our applications consists of several pages, which all adhere to a custom design theme we specified, to ensure consistency. We developed many custom react components that we could reuse on several of our pages, to ensure an efficient, yet customized development experience. The Frontend communicates with the backend over several API services we defined, that incorporate response handling to ensure that the user always gets displayed what he needs to know.
+The user interface of our applications consists of multiple pages, all following a design theme we established to ensure consistency. We developed many custom React components that we could reuse on several of our pages to ensure efficient, yet custom development. The frontend communicates with the backend through several API services we defined, which include response handling to ensure the user is always shown what they need to know.
 
 ## Backend
-The Backend consists of the Service Layer, where we defined all the Controllers, the Logical Layer with all the UseCases and the DataAccess Layer which handles all interactions with our Postgres Database. 
+The backend consists of the Service Layer, where we defined all controllers, the Logical Layer with all UseCases and the DataAccess Layer, which handles all interactions with our Postgres database. 
 
 ## Database
 The following image shows our Data Model.
