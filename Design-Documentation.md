@@ -30,7 +30,7 @@ For designing our application, we used **DaisyUI** on top of **Tailwind CSS**. T
 To ensure the application ran smoothly on different machines, we set up a **devcontainer**. Creating a devcontainer for a project allowed us to ensure consistent development across different machines. A devcontainer provides a development environment that is pre-configured and tailored to the specific needs of our project, and it also allows for easy setup and configuration of the development environment. Additionally, a devcontainer can be used to package the application and its dependencies into a single package, which can be easily deployed to our production server. This helps to ensure that the application will run consistently and reliably on different machines, regardless of their configuration.
 
 # Software architecture
-The following image provides an overview of our entire runtime and code components.
+The following image provides an overview of our runtime and code components.
 
 ![Software Architecture](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/architecture.png)
 
