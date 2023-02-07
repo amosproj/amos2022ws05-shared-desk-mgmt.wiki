@@ -7,6 +7,8 @@ There are two options:
 ![Login Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/login_page.png)
 2. Create an account via the Register-Dialogue which is opened by clicking the "Register"-Button on the Login-Dialogue.
 ![Register Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/register_page.png)
+If you also want to register your company, you can check the checkbox.
+![Register new Company](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/register_page_company.png)
 3. Get in touch with a developer or your company admin who can approve your registration request.
 4. Log in with your credentials.
 5. If you don't want to register a new user, log in with the following credentials:  
@@ -21,7 +23,7 @@ There are two options:
 ## Book a new desk
 1. Click on "Book a desk" in the sidebar.
 ![Book a desk](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/addBooking_page.png)
-2. Now, you can select your preferred start and end time, location, building, room and type of desk. If there are available desks meeting your selected criteria, they will be shown.
+2. Now, you can select your preferred start and end time, location, building, room and type of desk or filter via the collapse components. All desks meeting your criteria will be shown with their booked state and you can book an available desk.
 ![Book a desk - Available Desks](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/addBooking_page1.png)
 3. To book a timeslot at a desk, hit the "Book"-Button by the desk. If the desk is available you will be informed.
 ![Book a desk - Booking](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/addBooking_page2.png)
