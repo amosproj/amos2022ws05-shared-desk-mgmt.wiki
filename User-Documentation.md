@@ -33,6 +33,7 @@ There are two options:
 ![Booking Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/booking_page.png)
 
 P.S.: If you log in during december, you can find a santa hat on our logo.
+
 ![Logo with santa hat](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/logo_christmas.jpg)
 
 # Admin Workflow
