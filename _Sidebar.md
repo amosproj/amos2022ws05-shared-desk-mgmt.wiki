@@ -1,3 +1,5 @@
+[[Home]]
+
 [[Build Documentation]]
 
 [[Design Documentation]]
