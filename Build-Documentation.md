@@ -1,7 +1,8 @@
-# Production Build 
+# Production Build
 ## Preparations
 * Docker Installation
 * Environment for .sh scripts
+
 ## How-To
 1. Clone git repository
 2. Navigate to the src-folder
