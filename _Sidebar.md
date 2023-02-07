@@ -1,3 +1,5 @@
-* [[Build Documentation]]
-* [[Design Documentation]]
-* [[User Documentation]]
+[[Build Documentation]]
+
+[[Design Documentation]]
+
+[[User Documentation]]
