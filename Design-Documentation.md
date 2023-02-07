@@ -11,7 +11,14 @@
 [Software Architecture](#software-architecture)
 
 > [Frontend](##frontend)
+
 > [Backend](##backend)
+
+> [Database](##database)
+
+[API Specification](#api-specification)
+
+[Detailed List of Technology](#detailed-list-of-technology)
 
 # Software architecture
 The following image provides an overview of our entire runtime and code components.
