@@ -45,7 +45,4 @@ The following image shows our Data Model.
 [Swagger Documentation](https://amosproj.github.io/amos2022ws05-shared-desk-mgmt/)
 
 # Detailed List of Technology
-* Docker
-* .NET
-* Next.js
 * For more details see [bill of materials](https://docs.google.com/spreadsheets/d/1LUbmaLufCeIq6UPbuvRlQrnZx9TGKXqAJfG-utjM0dc/edit#gid=927854276).
