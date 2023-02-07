@@ -32,6 +32,9 @@ There are two options:
 2. Now you can edit or delete your future bookings by using the buttons to the right of each booking.
 ![Booking Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Screenshot/booking_page.png)
 
+P.S.: If you log in during december, you can find a santa hat on our logo.
+![Logo with santa hat](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/develop/Documentation/Screenshot/logo_christmas.png)
+
 # Admin Workflow
 1. Open a browser and navigate to [http://localhost:3000](http://localhost:3000) or [http://deskstar.de](http://deskstar.de).
 2. Log in with your credentials with admin rights or use the following credentials (not working on the production server):  
