@@ -1,3 +1,10 @@
+##### Table of Contents  
+[Production Build](#production-build)
+
+[Local Dev-Setup](#local-dev-setup-containered)
+
+[Local Database Setup](#local-database-setup)
+
 # Production Build
 ## Preparations
 * Docker Installation
