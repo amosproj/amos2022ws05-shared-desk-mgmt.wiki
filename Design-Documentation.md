@@ -8,8 +8,8 @@
 - To ease the development of our application and avoid errors on different machines, we set up a devcontainer which helped tackling this a lot.
 
 ##### Table of Contents  
-[Software Architecture](# Software Architecture)
-[Frontend](## Frontend)
+[Software Architecture](#software-architecture)
+[Frontend](##frontend)
 
 
 # Software architecture
