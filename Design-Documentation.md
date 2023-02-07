@@ -1,11 +1,16 @@
 # Technical Design Overview
-- we were given requirements by our industry partner regarding the rough technology stack. This included React for Frontend Development as well as .Net with C# in the Backend.
-- For the UI no further requirements were given, which is why we first started creating Mockups in Miro, which we then later build
-- We decided to go for next.js as a react framework, because ...
-- For the authentication we used next-auth, as ...
-- For CSS components we used Daisy UI on top of Tailwind CSS, to
-- For the database, we went with PostgresSQL, as this is ...
-- To ease the development of our application and avoid errors on different machines, we set up a devcontainer which helped tackling this a lot.
+
+Our industry partner specified requirements for the rough technology stack. This included React for the frontend and .Net with C# in the backend. 
+
+Based on the requirements, we decided to go for **next.js** as a React framework, as it provides an efficient environment for developing React applications. It provides an intuitive API for quickly creating production-ready React applications, with features like server-side rendering, static optimization, and automatic routing, which were very helpful in the course of the project.
+
+For the authentication we used **Next-auth**, which is a popular and powerful authentication library for React applications. It provides features such as built-in support for multiple authentication providers, secure session management, and an intuitive and extensible API that makes it easy to customize authentication for a project.
+
+For designing our application, we used **DaisyUI** on top of **Tailwind CSS**. Tailwind CSS is a utility-first CSS framework that provides low-level styling classes that make it easy to create custom designs quickly. Daisy UI is a highly-customizable UI library built on top of Tailwind CSS, providing a set of ready-made components that can be quickly adapted to fit the design of our application. Using these two together allowed for rapid styling of the Deskstar Frontend, while still providing a great level of customization.
+
+**PostgresSQL** was chosen for the database, as it is a powerful and reliable relational database. 
+
+To ensure the application ran smoothly on different machines, we set up a **devcontainer**. Creating a devcontainer for a project allowed us to ensure consistent development across different machines. A devcontainer provides a development environment that is pre-configured and tailored to the specific needs of our project, and it also allows for easy setup and configuration of the development environment. Additionally, a devcontainer can be used to package the application and its dependencies into a single package, which can be easily deployed to our production server. This helps to ensure that the application will run consistently and reliably on different machines, regardless of their configuration.
 
 ##### Table of Contents  
 [Software Architecture](#software-architecture)
