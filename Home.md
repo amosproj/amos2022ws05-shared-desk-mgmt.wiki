@@ -4,4 +4,4 @@ We hope you have fun with this performant and feature-rich full-stack applicatio
 
 Feel free to try it out locally or on our website [http://deskstar.de](http://deskstar.de).
 
-![Home Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/main/Documentation/Screenshot/index_page.png)
+![Home Page](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/raw/main/Documentation/Screenshot/index_page.png)
