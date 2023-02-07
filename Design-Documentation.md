@@ -9,8 +9,9 @@
 
 ##### Table of Contents  
 [Software Architecture](#software-architecture)
-[Frontend](##frontend)
 
+> [Frontend](##frontend)
+> [Backend](##backend)
 
 # Software architecture
 The following image provides an overview of our entire runtime and code components.
