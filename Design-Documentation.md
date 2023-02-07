@@ -8,10 +8,13 @@
 - To ease the development of our application and avoid errors on different machines, we set up a devcontainer which helped tackling this a lot.
 
 ##### Table of Contents  
-[#Software Architecture](#Software Architecture)
+[Software Architecture](# Software Architecture)
+[Frontend](## Frontend)
+
 
 # Software architecture
 The following image provides an overview of our entire runtime and code components.
+
 ![Software Architecture](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/architecture.png)
 
 ## Frontend
