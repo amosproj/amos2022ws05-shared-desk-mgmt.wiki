@@ -1,5 +1,3 @@
-This document is intended to provide insight into the technical design of our project.
-
 # Technical Design Overview
 - we were given requirements by our industry partner regarding the rough technology stack. This included React for Frontend Development as well as .Net with C# in the Backend.
 - For the UI no further requirements were given, which is why we first started creating Mockups in Miro, which we then later build
@@ -24,6 +22,7 @@ The Backend consists of the Service Layer, where we defined all the Controllers,
 
 ## Database
 The following image shows our Data Model.
+
 ![Database Model](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/blob/main/Documentation/Database%20Model.png)
 
 # API Specification
