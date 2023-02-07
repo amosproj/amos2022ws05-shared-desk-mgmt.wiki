@@ -15,11 +15,11 @@ To ensure the application ran smoothly on different machines, we set up a **devc
 ##### Table of Contents  
 [Software Architecture](#software-architecture)
 
-> [Frontend](##frontend)
+[Frontend](##frontend)
 
-> [Backend](##backend)
+[Backend](##backend)
 
-> [Database](##database)
+[Database](##database)
 
 [API Specification](#api-specification)
 
