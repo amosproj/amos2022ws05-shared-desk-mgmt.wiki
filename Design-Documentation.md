@@ -32,7 +32,7 @@ To ensure the application ran smoothly on different machines, we set up a **devc
 # Software architecture
 The following image provides an overview of our runtime and code components.
 
-![Software Architecture](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/raw/main/Documentation/architecture.png)
+![Software Architecture](https://github.com/amosproj/amos2022ws05-shared-desk-mgmt/raw/main/architecture.png)
 
 ## Frontend
 The user interface of our applications consists of multiple pages, all following a design theme we established to ensure consistency. We developed many custom React components that we could reuse on several of our pages to ensure efficient, yet custom development. The frontend communicates with the backend through several API services we defined, which include response handling to ensure the user is always shown what they need to know.
